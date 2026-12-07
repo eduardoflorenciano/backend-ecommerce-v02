@@ -1,9 +1,12 @@
+# IDE
 .idea/
 .vscode/
 *.iml
 
+# Build
 target/
 
+# Logs
 logs/
 *.log
 *.gz
